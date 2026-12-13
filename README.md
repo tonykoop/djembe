@@ -1,5 +1,9 @@
 # Djembe — Engineering Documentation for a Stave-Built Drum
 
+[Explore the workshop photographs](explorer.html) · [Compare bowl volumes and the college notebook](explorer.html#lab)
+
+The photographed staves use short glued segments. The stacked rings illustrate a separate turning method. The frequency estimates describe an air cavity and still need comparison with recorded strikes.
+
 > *Stave-built djembes — a technique I learned at Morgan Drums (St. Paul, MN) in March 2010 and have been refining as both a craft and an engineering problem ever since.*
 
 ![Hero photo](images/00-hero-three-djembes.jpg)
@@ -37,7 +41,7 @@ validation or cut-ready geometry.
 - [`risks.md`](risks.md) — acoustic, fabrication, safety, scope, and evidence risks.
 - [`photo-shotlist.md`](photo-shotlist.md) — public-safe documentation and validation shots.
 - [`capstone-manifest.json`](capstone-manifest.json) — machine-readable packet status and release gates.
-- [`explorer.html`](explorer.html) — generated studio index for reviewing the starter packet and existing evidence.
+- [`explorer.html`](explorer.html) — workshop photographs, construction studies and interactive resonance estimates.
 - [`CAD/djembe.scad`](CAD/djembe.scad) — parametric OpenSCAD goblet-body envelope master (S/M/L Morgan profiles from `CAD/djembe-body/parametric-goblet.csv`); authority `pending_measurement`.
 - [`wolfram/djembe-goblet-acoustics.wl`](wolfram/djembe-goblet-acoustics.wl) — lumped-Helmholtz cavity acoustics source model for the same S/M/L profiles; source-only, authority `derived_preview`.
 - [`CAD/mcp-session-log.md`](CAD/mcp-session-log.md) — V5 provenance log for CAD-authoring, Wolfram, and packet-refresh sessions.
