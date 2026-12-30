@@ -228,3 +228,9 @@ djembe/
 | Build photos from 2008–2013 | low probability of recovery |
 
 Living document — the historical build context, acoustics derivation, and segmented-archive branch are already in place; the main remaining work is CAD body/stave/jig publication.
+
+## December 29, 2026 design review
+
+[Revision B packet and engineering review](docs/reviews/2026-12-29/README.md) · **REVISE** · 12 × 24 in drum.
+
+The verdict applies to this dated export only. Earlier studies retain their own dimensions and evidence. Fabrication and use remain unapproved.

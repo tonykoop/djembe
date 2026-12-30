@@ -1,0 +1,642 @@
+{
+  "instrument": "Stave djembe",
+  "revision": "djembe-B",
+  "maturity": "L1",
+  "scope": "12 × 24 in frozen draft. Stock through use, steps 1–31, source, 20 STEP files and prior F01–F09. Hold manufacture and loading pending revision.",
+  "limitations": "Static OCP and calculated samples only. Handle uses mesh vertices at 0.08 mm linear and 0.18 rad angular settings. No supplied machine setup, independent equipment ratings, physical trials, native rebuild or full family retest.",
+  "next_test": "Resolve F10 first with paired tolerance sections and the F04 fold. Reconcile F02 before power. No build clearance.",
+  "findings": [
+    {
+      "id": "F01",
+      "title": "Rim stock restored at nominal wall, cleanup still conditional",
+      "location": "Steps 3–6 and 16–19, local X along stave center",
+      "evidence": "At z 580 mm the inner seam has 134.451 − 132.385 = 2.066 mm and outside center 154.413 − 152.400 = 2.013 mm. At z 11.55 the corresponding reserves are 2.027 and 1.935 mm. Finished minus rough leaves 9.14 mm³ consistent with rounded wedge planes. A 1/32 in adverse shift costs 0.794 mm. At the allowed 19.05 mm wall the same rim needs 133.35 cos 10° = 131.324 mm, short by 1.061 mm against this pattern.",
+      "impact": "The default improves but the fixed fixture cannot cover the full parameter range.",
+      "action": "Restrict the pattern to verified dimensions or regenerate by wall. Verify fitted cutter clearance at 6 and 4.75 in, log drift and flattening, then record the 0.04 in trial gap and bore checks.",
+      "test": "Overlay both bevels on a full-size blank through the entire curve. Require positive cleanup on every finished face after measured saw drift and skims, then gauge a nine-piece dry half and the closed bore against declared tolerances.",
+      "severity": "blocker",
+      "status": "open",
+      "basis": "measured",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "walnut_a_step",
+        "rough_stave_walnut_step",
+        "pattern_large_step",
+        "stave_walnut",
+        "main",
+        "build_it"
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Turning instructions bypass the pre-power review",
+      "location": "Steps 2, 18–19 and Lathe stack",
+      "evidence": "Rough head sweep about 2 × 154.46 / cos 10° = 313.7 mm. Reported 13.2 in flange leaves 2.4 in radial over an 18 in base swing. Nominal 42 minus 33.05 in mixes center and shoulder datums. Live center unknown. Reported 1⅛ in jig bore conflicts with 1¼-8 interface. Off-machine trimming retains waste during turning. Step 18 still permits starting before review despite the response requiring review before power.",
+      "impact": "Clearance, retention and balance remain unknown.",
+      "action": "Put a hard hold before power in both guides. Reconcile plate and plug drawings and obtain qualified checks of actual span, fastening, torque, runout, tool sweep and stage limits.",
+      "test": "Require measured usable span and positive swept clearance through every tool position on the selected machine, plus documented retention and speed limits for each stage before power. A static fit alone cannot clear rotation.",
+      "severity": "blocker",
+      "status": "open",
+      "basis": "conflict",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "build_it",
+        "rough_stave_walnut_step"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Drying and weave loads remain unbounded",
+      "location": "Steps 1 and 27–29, 1.2/1.24",
+      "evidence": "Lower wrap stands 4.717 mm off the sampled stave. Actual hitch seats remain unknown. Straight axial sum 30.726 T agrees with the response. A T and T/2 return adds 0.072 T tangentially. Step 27 loads and dries before the step 28 stop. A sixth of first loop damage and half that for straight pulls cannot bound dry peaks or weave redistribution. Tail readings and a few deflections miss unequal legs.",
+      "impact": "Soft stack slip or local failure could precede the proposed stop.",
+      "action": "Extend hold to initial tension and drying. Require qualified test design and equipment limits, measured unequal reactions, calibrated leg monitoring and complete load margins including release. See F10.",
+      "test": "First bound one unequal dry return and verify contact locations. Require qualified margins for the complete load path through drying, puller use and diamonds, including a stop below the first damage or slip threshold.",
+      "severity": "blocker",
+      "status": "open",
+      "basis": "calculated",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "bottom_ring",
+        "crown_ring",
+        "flesh_ring",
+        "build_it",
+        "lacing"
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Wet fit improves but tail and travel remain uncertain",
+      "location": "Steps 1, 24–28, 1.20/1.25",
+      "evidence": "21 in stock now listed. Flesh clearance after one 1.5 mm layer is 1.525 mm. Wrapped crown leaves 8.90 − 3 − 4.7625 = 1.138 mm nominal. Static skin to first hitch gap is 1.768 mm with 1 mm hide and 4.3 mm rope. Tail top 592 minus wrapped crown top 585.21 gives 6.79 mm versus 9.525 mm trim if measured above wrap. Centerline instead gives 10.69 mm.",
+      "impact": "The drawing can imply too little tail. Fold compression and hitch motion could consume the reserve.",
+      "action": "Specify the trim datum and show the actual free fold. Keep provenance and treatment gate. Verify full wet grip, dry tail and travel with the selected ring pair.",
+      "test": "On a stationary full-size rim mock-up check actual folded stock with wrapped, hitched crown at thickness extremes. Require continuous bearing, retained tail and documented travel without binding wet or dry before load trials.",
+      "severity": "major",
+      "status": "open",
+      "basis": "measured",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "skin",
+        "top_loops",
+        "crown_wrap",
+        "flesh_ring",
+        "crown_ring",
+        "build_it"
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "Foot slide now checked after finish, extreme diameter still conflicts",
+      "location": "Steps 12, 20–22",
+      "evidence": "Coaxial wrapped bore radius 103.54 less arc peak 98.856 at z 11.55 gives 4.684 mm on the approach to the neck. At z 25.4 radial wall ≈97.522 − 80.341/cos 10° = 15.94 mm. Maximum foot_d shifts peak by 0.635 mm, giving 198.982 mm OD before finish versus 198.12 anywhere. At minimum steel ID 8.1875 in and nominal wrap 0.731 mm, this shifted peak leaves 3.759 mm, only 0.584 mm beyond the rod check.",
+      "impact": "Finish, offset and wrap variation may exhaust clearance.",
+      "action": "Limit actual crest diameter including finish. Measure full passage with offset, wrap and remaining wall before accepting any rework.",
+      "test": "Verify free passage up to the tying position over the largest finished profile with eccentricity and finish included. Record minimum clearance and remaining wall.",
+      "severity": "major",
+      "status": "open",
+      "basis": "calculated",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "stave_walnut",
+        "main",
+        "bottom_wrap",
+        "bottom_ring",
+        "walnut_a_step"
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "Separate collar improves spacing, carry attachment still unproved",
+      "location": "Steps 30–31, 1.75 against nearby rope",
+      "evidence": "Nearest sampled mesh vertices from all three handle bodies to hitches 1.37/38 are 11.91/12.07 mm versus 9.525 requested. Lower 1.52/53 give 40.88/25.40 mm and lace 1.69 gives 16.93 mm. These are upper bounds on minimum distances. Model uses 4 mm eye rope, simplified doubles and whipping in place of four actual knotted loops.",
+      "impact": "The old crowding appears reduced. Knots, hand access, swing, strap load sharing and collar creep remain unknown.",
+      "action": "Keep carry, strap and hanging hold. Model full knots and padding, check unloaded clearance, then obtain qualified dynamic and sustained load assessment including crown movement.",
+      "test": "Mock up the wrap, hitch, two legs and handle at full diameter. Check free adjustment, hand room and unloaded swing, then under qualified carry loads require no trapping, hitch migration or abrasion.",
+      "severity": "major",
+      "status": "open",
+      "basis": "measured",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "handle",
+        "neck_collar",
+        "top_loops",
+        "bottom_loops",
+        "build_it"
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "Air estimate correctly qualified, player response untested",
+      "location": "Try it equations and step 29",
+      "evidence": "At default 15.875 mm wall and 196.85 mm foot, recomputed bowl 12.205 L and throat 0.02677/mm give 95.50 Hz at 343000 mm/s. Display now explicitly excludes a tuning target. Sixteen taps requested without a repeatability record.",
+      "impact": "Air alone cannot predict coupled strike response.",
+      "action": "Agree on a range and repeatability criterion before recording controlled strikes after load clearance.",
+      "test": "After load clearance record humidity, hide thickness, ring heights and taps at all 16 positions. Compare repeated center and edge strikes with foot free and partially obstructed at fixed tension. Reject persistent unevenness or a missed agreed range before further tightening.",
+      "severity": "minor",
+      "status": "needs-test",
+      "basis": "calculated",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "try_it",
+        "main"
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "Nominal nesting works, half-shell alignment awaits trial",
+      "location": "Buy and steps 4–6, 13–17",
+      "evidence": "26 in envelope in 26.5 leaves 0.5 in. Pattern span (154.463 − 63.351)/25.4 plus two 1.125 pitches uses 5.837 in of 6. Rough width 54.47 mm fits 60.325. Six triples match 3/3/6/6 zebra, sapele, walnut and cherry without rejects. The tenth is sapele. Adjacent 1.2/1.5 meet within 0.001 mm. Seven strap stations and closed support improve the sequence. No measured kerf, split restraint, former extraction or cured axis.",
+      "impact": "One reject loses the set. Contact of an ideal seam cannot demonstrate unforced closure.",
+      "action": "Prove three actual blanks with waste, check form removal and both halves on common datums, record roundness and axis through cure.",
+      "test": "Verify three corrected profiles per block including end waste. Dry-clamp both nines in order, check coplanar ends and full seam contact without forced closure, then measure bore, roundness and axis before glue and after qualified cure.",
+      "severity": "major",
+      "status": "open",
+      "basis": "calculated",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "rough_stave_walnut_step",
+        "pattern_large_step",
+        "main",
+        "flesh_ring"
+      ]
+    },
+    {
+      "id": "F09",
+      "title": "Rolling stock now adequate on paper, finished hoops and rope unverified",
+      "location": "Buy, steps 7–12, 23, 26, 29–30",
+      "evidence": "2πR gives 39.233, 40.865 and 26.775 in. Adding 4 in fits 48/48/36 in. Four readings precede paint and bottom has a minimum but no explicit spread limit. Rope budget 150 − 16 − 14 − 60 − 25 = 35 ft spare. Thirty-two straight center spans use about 23.6 ft before returns and weave.",
+      "impact": "Actual knot take-up, weld quality and painted ovality can still invalidate fit.",
+      "action": "After ring decision, document all finished profiles, flatness and weld acceptance. Measure knot repeat and complete main tail consumption.",
+      "test": "Record finished IDs, flatness and weld inspection for all three hoops. Trial the repeated knot pitch and verify that the main run leaves both diamond rows and tie-off.",
+      "severity": "minor",
+      "status": "needs-test",
+      "basis": "calculated",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "flesh_ring",
+        "crown_ring",
+        "bottom_ring",
+        "lacing",
+        "weave"
+      ]
+    },
+    {
+      "id": "F10",
+      "severity": "blocker",
+      "test": "Require worst-case positive capture for the chosen stop with finished profiles and tolerances, plus qualified evidence of retained fold and no bypass under asymmetric drying, tuning and service loads.",
+      "title": "Enlarged crown loses the bare steel stop",
+      "basis": "measured",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "flesh_ring",
+        "crown_ring",
+        "crown_wrap",
+        "skin"
+      ],
+      "location": "1.1 and 1.21–22, steps 7–10 and 25–29",
+      "evidence": "B crown bore radius 162.025 exceeds flesh outside 161.775 by 0.250 mm. A had positive overlap per the response. Cloth alone restores 0.475 mm nominal overlap, so this demonstrates loss of steel capture without proving loaded slip.",
+      "impact": "Retention depends on unqualified compression and migration during drying and tuning.",
+      "action": "Owner to settle positive capture before bending or welding either head ring. Recheck wet clearance, matched tooling and qualified loaded retention before propagation.",
+      "status": "open"
+    },
+    {
+      "id": "F11",
+      "severity": "major",
+      "test": "Register on finished foot and axis. Compare the entire turning region against a declared profile tolerance and minimum remaining wall, including spline extrema.",
+      "title": "Profile gauge and finished shoulder disagree",
+      "basis": "measured",
+      "source_ids": [
+        "build-plan",
+        "findings-response",
+        "stave_djembe_rev_B_step",
+        "gauge_large_step",
+        "walnut_a_step",
+        "stave_walnut"
+      ],
+      "location": "Step 18, gauge Y versus walnut Z from finished foot",
+      "evidence": "At 520, 530 and 540 mm gauge X minimum is 151.591, 152.067 and 152.319 mm versus finished X maximum 152.100, 152.637 and 152.723 mm. Difference peaks among these at 0.570 mm. At 381 mm difference is only 0.012 mm. This is before edge rounding.",
+      "impact": "Following the gauge can remove intended wall near the shoulder. No allowable profile error stated.",
+      "action": "Choose a controlling contour and regenerate or tolerance the gauge. Distinguish turning stock from rounded ends.",
+      "status": "open"
+    }
+  ],
+  "sources": {
+    "build-plan": {
+      "file": "build-plan.md",
+      "sha256": "b1d1a2fd40f23baa0ef5043fbf101a2acb0cf024162367563052a6d5a83b841a"
+    },
+    "findings-response": {
+      "file": "findings-response.md",
+      "sha256": "d88cbca1ea57a7857e6fa3bfe2ba52ad884438efefa0ddfd6c793eee60df8446"
+    },
+    "gauge_large": {
+      "file": "reference/gauge_large.part.txt",
+      "sha256": "abaa94afe66482cf4851ec5d9f9bb14946a8a6f08b9e7ea0735da46b7ff7b1b0"
+    },
+    "gauge_large_step": {
+      "file": "reference/gauge_large.step",
+      "sha256": "1feaa2b4bcf69395e62e770ab186725453bb20b642bf0fbb233bb3b71512ac92"
+    },
+    "pattern_large": {
+      "file": "reference/pattern_large.part.txt",
+      "sha256": "23ad183f4f12e5e0cd77e52eccf6f280f81435779e4571507399f87ba9258eef"
+    },
+    "pattern_large_step": {
+      "file": "reference/pattern_large.step",
+      "sha256": "859237af71d40259a2b4c19f0dfb5947d9512232cc57932d840301a00bb425eb"
+    },
+    "rough_stave_walnut": {
+      "file": "reference/rough_stave_walnut.part.txt",
+      "sha256": "3c21d62c250ef47f407cf64f93ca9f69705cebf4b0751ba382c1cbc5759b0f71"
+    },
+    "rough_stave_walnut_step": {
+      "file": "reference/rough_stave_walnut.step",
+      "sha256": "954bbebfd29386665427e2753580948d6b73e1d2dc8c817aff18f48b6de5b7de"
+    },
+    "bottom_loops": {
+      "file": "source/bottom_loops.part.txt",
+      "sha256": "397be21459ae64cc43f18f3a4569aac23f2cf8b395eac9b7ab12c4eebdfdb8ba"
+    },
+    "bottom_ring": {
+      "file": "source/bottom_ring.part.txt",
+      "sha256": "8b50e3fdc261fbfb8e341d75e371a4d4708bcad5a66b118478c257e8accd98d6"
+    },
+    "bottom_wrap": {
+      "file": "source/bottom_wrap.part.txt",
+      "sha256": "dd00f8bb375b5348423c87911284df0d13290126bff8e47adb8a28c5a36af2d1"
+    },
+    "build_it": {
+      "file": "source/build_it.tab.txt",
+      "sha256": "8bec38506bb458d22337ef402df8248bd845620aa8f35da493d6b158d7956e12"
+    },
+    "change": {
+      "file": "source/change.json",
+      "sha256": "8f369a2f132ceb4ad0b88cd1b470c4acc2cfb24b6d793d69a01f5f8dbc588096"
+    },
+    "crown_ring": {
+      "file": "source/crown_ring.part.txt",
+      "sha256": "6f450f383b9e121f49aafab1c9406e46d064fb8b9dc0d690cb1773553c260fba"
+    },
+    "crown_wrap": {
+      "file": "source/crown_wrap.part.txt",
+      "sha256": "6fa3636121968513cb6c1c66a47b85fcf6c1dc422fc7568073bfc4b4fbb595eb"
+    },
+    "design": {
+      "file": "source/design.json",
+      "sha256": "5584454993724c52bb1157a3a80bb706b9036c3b9bb57fae1949ccb5800140ae"
+    },
+    "flesh_ring": {
+      "file": "source/flesh_ring.part.txt",
+      "sha256": "3e5cbe4fbb17b1336189cfe7ee123b651013deaad3397ea2278cee77e56d9717"
+    },
+    "handle": {
+      "file": "source/handle.part.txt",
+      "sha256": "cb73ff926027098a6d8d37d72d372d2c9ec69aea0f342c4980660fe83527c728"
+    },
+    "lacing": {
+      "file": "source/lacing.part.txt",
+      "sha256": "d1847c91d507f4e1b5ab2da9310f3201906edd51738f764f20c4162d67c9467b"
+    },
+    "main": {
+      "file": "source/main.asm.txt",
+      "sha256": "cadf2c1e09ca32b720cfa8e05db214c2d0f48158d284294a66b58439f3410faf"
+    },
+    "manifest": {
+      "file": "source/manifest.txt",
+      "sha256": "85605e0c2c274cce710bc39232fadc024c828d3bb10acbf3b5bd202423495f75"
+    },
+    "neck_collar": {
+      "file": "source/neck_collar.part.txt",
+      "sha256": "664a6347e4c24bdcf2d003198d7682c59501c7b9e579b3bbec84b8d98e7f245c"
+    },
+    "saved-views": {
+      "file": "source/saved-views.json",
+      "sha256": "06ac43820eada469e1baa6cff1e9e2c1483a474a7cad398639789c167c452d76"
+    },
+    "skin": {
+      "file": "source/skin.part.txt",
+      "sha256": "af52d81b6568e6ee91aff499280d8e0f87da39374388afb729f6f6d095d5ebd4"
+    },
+    "stave_cherry": {
+      "file": "source/stave_cherry.part.txt",
+      "sha256": "57e531879a58290ac3d26504084ea6048876f3a68d98adc027c13c5ed7d328dc"
+    },
+    "stave_mahogany": {
+      "file": "source/stave_mahogany.part.txt",
+      "sha256": "3af93dac11f2436cd6a8bc1d2508d9d7b3e162300b19ee7c1265063825073312"
+    },
+    "stave_walnut": {
+      "file": "source/stave_walnut.part.txt",
+      "sha256": "cb55048c90cea4b2bbddc890dfbccbee78ba2c61e80adac55e1663734c7b5f33"
+    },
+    "stave_zebrawood": {
+      "file": "source/stave_zebrawood.part.txt",
+      "sha256": "027d3e17b3cdd3cc26b0a5bb5e0ad89bdee0b98fb2440dba3dc4c9a982ce782b"
+    },
+    "top_loops": {
+      "file": "source/top_loops.part.txt",
+      "sha256": "4ab35f317f6174ca938ec4ff47c82cb1a3791245486c040735f5d43335d2ddad"
+    },
+    "try_it": {
+      "file": "source/try_it.tab.txt",
+      "sha256": "20327799f316536b81e202f0f802f5bee42320c95fb71eb0adfaf036d10dcfd1"
+    },
+    "weave": {
+      "file": "source/weave.part.txt",
+      "sha256": "dc584b7a0b51a8aa45ae6963ea6dad5c894e3143870d126488678cde4a80c02f"
+    },
+    "bottom_loops_step": {
+      "file": "step/parts/bottom_loops.step",
+      "sha256": "8ba41bf5e179ca9d7d3f0ad846cb3c3fee3aeb81d7af898a026eb2bdbabd3b2a"
+    },
+    "bottom_ring_step": {
+      "file": "step/parts/bottom_ring.step",
+      "sha256": "564eedeb7594ee02cb63c00bc235321838b6cdeb0b29391963eb204b3ed6877d"
+    },
+    "bottom_wrap_step": {
+      "file": "step/parts/bottom_wrap.step",
+      "sha256": "852e9deb8994a866dd0f08661953fcb01e4732df3c97bd5610a053518dbeb830"
+    },
+    "cherry_a_step": {
+      "file": "step/parts/cherry_a.step",
+      "sha256": "b1bc852dc2c0d353358672bce207d1988aeb0515c22a643c5903c1ae20baf8c4"
+    },
+    "crown_ring_step": {
+      "file": "step/parts/crown_ring.step",
+      "sha256": "0cfc1f0e5438e53fe6b1a3c641f9a6c61766c9973970c1b46fea9b68e08c4b29"
+    },
+    "crown_wrap_step": {
+      "file": "step/parts/crown_wrap.step",
+      "sha256": "b6972cfbdd2f37e428eb6cbcbc422aee146f1633bcdb0073d506cd2fe6724f8e"
+    },
+    "flesh_ring_step": {
+      "file": "step/parts/flesh_ring.step",
+      "sha256": "f18fd2548a3c85c65b2c56b894eb06bc312063d32c21c903e9ff9e69d9df59da"
+    },
+    "handle_step": {
+      "file": "step/parts/handle.step",
+      "sha256": "7269da4d8a58ae472adfd5c89754478b82463c956294ab73ecb277ef60a6c437"
+    },
+    "lacing_step": {
+      "file": "step/parts/lacing.step",
+      "sha256": "78f262eda4969722167fc065ae2fcf0cad651a31b9e543b8b07ba7ca7a48e41f"
+    },
+    "neck_collar_step": {
+      "file": "step/parts/neck_collar.step",
+      "sha256": "28670c6aec19e3d3e0f968e4cefceca1a904b71ba992501b5fab1c72703b6c6a"
+    },
+    "sapele_step": {
+      "file": "step/parts/sapele.step",
+      "sha256": "705d73ad37bc332378700b61e7b4fe1335e38e5d0d347fd51b058f753c14b0c7"
+    },
+    "skin_step": {
+      "file": "step/parts/skin.step",
+      "sha256": "23dab3c57f0e9054643ecde5176db87117cbc7b083cc9fd64cdd3c7e817c6fe0"
+    },
+    "top_loops_step": {
+      "file": "step/parts/top_loops.step",
+      "sha256": "306da069f8281cb264fd522769e54d1bbaebd1b07d32158d5d8edecc806f50e2"
+    },
+    "walnut_a_step": {
+      "file": "step/parts/walnut_a.step",
+      "sha256": "ac1cc701efe026724d26d9f2bddaf4f7af55f95111e012d93d363f06b7335943"
+    },
+    "weave_step": {
+      "file": "step/parts/weave.step",
+      "sha256": "658ac47836375a709951f10fcb1a5e7501240be1442d3f369f9f97b795722c4c"
+    },
+    "zebra_step": {
+      "file": "step/parts/zebra.step",
+      "sha256": "6878e38fa2af4ae94a91d7a84e9879d36fd776ba9254ec9c783a1b1d5f950fea"
+    },
+    "stave_djembe_rev_B_step": {
+      "file": "step/stave_djembe_rev_B.step",
+      "sha256": "caf5b56d46856cfd57def5083b10f6c9026a6297c1ea51cd76d433709b81df9b"
+    }
+  },
+  "coverage": {
+    "expected": [
+      "12 × 24 in B",
+      "Pattern / 12 × 24 B",
+      "Beveled walnut blank / 12 × 24 B",
+      "Profile gauge / 12 × 24 B",
+      "Bevel carrier, fences and cauls / 12 × 24 B",
+      "Glue stand and formers / 12 × 24 B",
+      "Lathe plugs and faceplate / 12 × 24 B",
+      "Roller cradle / 12 × 24 B",
+      "Ring form / 12 × 24 B",
+      "Family drum / 9 × 18 in family",
+      "Pattern / 9 × 18 in family",
+      "Gauge / 9 × 18 in family",
+      "Bevel carrier / 9 × 18 in family",
+      "Glue stand / 9 × 18 in family",
+      "Lathe plugs / 9 × 18 in family",
+      "Roller cradle / 9 × 18 in family",
+      "Ring form / 9 × 18 in family",
+      "Family drum / 10 × 20 in family",
+      "Pattern / 10 × 20 in family",
+      "Gauge / 10 × 20 in family",
+      "Bevel carrier / 10 × 20 in family",
+      "Glue stand / 10 × 20 in family",
+      "Lathe plugs / 10 × 20 in family",
+      "Roller cradle / 10 × 20 in family",
+      "Ring form / 10 × 20 in family",
+      "Family drum / 12 × 24 in family",
+      "Pattern / 12 × 24 in family",
+      "Gauge / 12 × 24 in family",
+      "Bevel carrier / 12 × 24 in family",
+      "Glue stand / 12 × 24 in family",
+      "Lathe plugs / 12 × 24 in family",
+      "Roller cradle / 12 × 24 in family",
+      "Ring form / 12 × 24 in family"
+    ],
+    "rows": [
+      {
+        "item": "12 × 24 in B",
+        "depth": "full",
+        "detail": "Traced procurement through tuning and carry holds. OCP found 78 valid solid occurrences, including 18 sectors, 16 each of upper hitches, lower hitches and lace runs, two collar and three handle bodies. All 16 separate part exports inspected as examples."
+      },
+      {
+        "item": "Pattern / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Seven axial sections match rough limits including z 580."
+      },
+      {
+        "item": "Beveled walnut blank / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Solid subtraction and corner checks F01."
+      },
+      {
+        "item": "Profile gauge / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Checked sheet Y against axial Z including shoulder F11."
+      },
+      {
+        "item": "Bevel carrier, fences and cauls / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Read tab datum and cutter reach. No mounted geometry."
+      },
+      {
+        "item": "Glue stand and formers / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Checked order and seven stations. No release geometry."
+      },
+      {
+        "item": "Lathe plugs and faceplate / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Checked reported stack and interface conflict F02."
+      },
+      {
+        "item": "Roller cradle / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Off-machine trim sequence only. Roller location and restraint absent."
+      },
+      {
+        "item": "Ring form / 12 × 24 B",
+        "depth": "sampled",
+        "detail": "Response reports old 12.16 and 12.54 in tiers. No B form supplied."
+      },
+      {
+        "item": "Family drum / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Pattern / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Gauge / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Bevel carrier / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Glue stand / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Lathe plugs / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Roller cradle / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Ring form / 9 × 18 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Family drum / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Pattern / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Gauge / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Bevel carrier / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Glue stand / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Lathe plugs / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Roller cradle / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Ring form / 10 × 20 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Family drum / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Pattern / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Gauge / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Bevel carrier / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Glue stand / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Lathe plugs / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Roller cradle / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      },
+      {
+        "item": "Ring form / 12 × 24 in family",
+        "depth": "not checked",
+        "detail": "Response identifies unchanged family. No corresponding revision B family export for independent retest."
+      }
+    ]
+  }
+}
