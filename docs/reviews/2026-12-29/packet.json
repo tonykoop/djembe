@@ -1,0 +1,12 @@
+{
+  "instrument": "Djembe",
+  "revision": "B",
+  "date": "2026-12-29",
+  "original": "djembe-revision-B.zip",
+  "original_sha256": "3d50d476a9d198b6ac6bf05856241b858effb008306ef1274e87d94567cf6c62",
+  "tracked": "djembe-revision-B.zip",
+  "tracked_sha256": "3d50d476a9d198b6ac6bf05856241b858effb008306ef1274e87d94567cf6c62",
+  "manifest": "files.sha256",
+  "manifest_entries": 48,
+  "designer_response": "findings-response.md"
+}
