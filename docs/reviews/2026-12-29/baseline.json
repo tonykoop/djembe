@@ -1,0 +1,211 @@
+{
+  "instrument": "Stave djembe",
+  "revision": "djembe-A",
+  "sources": {
+    "HANDOFF": {
+      "file": "HANDOFF.md",
+      "sha256": "a53088b15bbd468a96b0cf880bc2b6b775fc2bac181bf9c68c0fb3ddea0ba2ee"
+    },
+    "build-plan": {
+      "file": "build-plan.md",
+      "sha256": "cfaa1379c102872adb2e0216c1a0ca343f6b17f08e248278f5644089b7d0faea"
+    },
+    "step": {
+      "file": "djembe-assembly.step",
+      "sha256": "aa7ae90ebb8dfcdb1a86c7494eda042a8b5714807312dd685d612524aa39b5a4"
+    },
+    "geometry-report": {
+      "file": "geometry-report.txt",
+      "sha256": "82d322273183c527565bf34647f6c6164f204c6adc28adc406e1900e6c78991c"
+    },
+    "views": {
+      "file": "views.png",
+      "sha256": "048fb150849ae79d004d295d2bac2840c24e2d9326dad5b5324008a336b737f9"
+    },
+    "bottom_loops.part": {
+      "file": "source/bottom_loops.part.txt",
+      "sha256": "09c5de230bc5fe60be4b4c22bd8af0a8ea9fa16bc4b96ffeb67827d8d9b0b3ba"
+    },
+    "bottom_ring.part": {
+      "file": "source/bottom_ring.part.txt",
+      "sha256": "cfbcddd8f2298180779b6daa12a4feb484ed0b8175fb69491764db41720b836d"
+    },
+    "bottom_wrap.part": {
+      "file": "source/bottom_wrap.part.txt",
+      "sha256": "780ed99cec6afac6112d90fb42045550d71bd12ea1c9d5df4796ee0e790c8af7"
+    },
+    "build_it.tab": {
+      "file": "source/build_it.tab.txt",
+      "sha256": "a43fb670536d6a549eb501a0dcd8ec86ff3edead17b02a0212476332f393700c"
+    },
+    "change": {
+      "file": "source/change.json",
+      "sha256": "68e3f2c555f225469c4e6a5bb01b686868ba259d21a0a047bebd2850c61be08a"
+    },
+    "crown_ring.part": {
+      "file": "source/crown_ring.part.txt",
+      "sha256": "415012113a86a39066d162300ca7cc75f9659ffd53442f3ac9dbc28a5266bb23"
+    },
+    "crown_wrap.part": {
+      "file": "source/crown_wrap.part.txt",
+      "sha256": "4b449d77cc139cf4f0f945f7fdb85a22ceb1727ec7307ab25f91207d7ae518d0"
+    },
+    "design": {
+      "file": "source/design.json",
+      "sha256": "79ec4ffdc77667f90ae889bb380ec294d46912db6f804df81cf4ffe1e5953ab8"
+    },
+    "flesh_ring.part": {
+      "file": "source/flesh_ring.part.txt",
+      "sha256": "fbbfa9e2b3efaba6d369e8b761238baeaf5ec5d9f2315eddba0948a0503decc8"
+    },
+    "handle.part": {
+      "file": "source/handle.part.txt",
+      "sha256": "5472971e0cdfdbf6ffea4119842a6228a32e62c2412a470aa4ecc2cb2f7539bc"
+    },
+    "lacing.part": {
+      "file": "source/lacing.part.txt",
+      "sha256": "c9729ade11f2d682a40b3c52c39094dfd1976e7a3e1aa5a1570adfae3a5778c5"
+    },
+    "main.asm": {
+      "file": "source/main.asm.txt",
+      "sha256": "85f06cb085d5a10c3bb42aaf76524ee788cf21d1df15cdbdfa109cd902815897"
+    },
+    "skin.part": {
+      "file": "source/skin.part.txt",
+      "sha256": "246d21d9149b789197738b241269241bdc433218093eced67120cd5bb0b18d84"
+    },
+    "stave_cherry.part": {
+      "file": "source/stave_cherry.part.txt",
+      "sha256": "da321706a803b9d79593ae48aab7a7681295b92cf6e4d95c49de1bc2f8269778"
+    },
+    "stave_mahogany.part": {
+      "file": "source/stave_mahogany.part.txt",
+      "sha256": "3deda7954473efa0dc719cb330c94958f6633c16e7de7ceda8955b6be3984fa4"
+    },
+    "stave_walnut.part": {
+      "file": "source/stave_walnut.part.txt",
+      "sha256": "cc2c44517a569fb22d2ed295f3f5dfbf584154ed1f0aa5810b0970200dcd36bc"
+    },
+    "stave_zebrawood.part": {
+      "file": "source/stave_zebrawood.part.txt",
+      "sha256": "c7ba34efb3180d140e728bb1350eb74d1645b776022693326afcae8e5aea8dec"
+    },
+    "top_loops.part": {
+      "file": "source/top_loops.part.txt",
+      "sha256": "12c993e350a0742ac46ef69ded9bf71fa2635237f2953a94bb81fefbd88eec13"
+    },
+    "try_it.tab": {
+      "file": "source/try_it.tab.txt",
+      "sha256": "d87cdda14e0fd679f11ba3d63e09f488264e3fd862c42a174f174d5f5ffdfce6"
+    },
+    "weave.part": {
+      "file": "source/weave.part.txt",
+      "sha256": "3f109c2f429b28cacaf29b840ef5e7282d7457d164ca99e92483b4888a1cad4f"
+    }
+  },
+  "maturity": "L1",
+  "scope": "REVISE before cutting stock. Proceed with layout and stationary mock-ups only. Preserve the two-half dry fit and off-drum welding. Reviewed the frozen default, original Build it data, plan, views, profiles, rope paths and OCP STEP inventory. All 76 leaves across 17 product labels were valid solids, including three handle leaves for one braid. World Z starts at the foot. The 609.6 mm shell confirms 24 in. See work/sections.json for sampled sections and pair checks.",
+  "limitations": "No previous ledger, native rebuild, full tolerance or motion sweep, rated fixture, physical trial or load evidence. The supplemental STEP rope intersection run stalled and was stopped without results. Rope classifications use mesh reports and source geometry. Static contacts cannot establish loaded fit. No build approval.",
+  "next_test": "Overlay a 1:1 rim cross-section at z 580 mm on the proposed rough blank and both cradle datums. Compare centered and offset registration at fixed bevel angle. Stop if either inner corner is missing or outer cleanup disappears. Repeat at the neck and shoulder before a nine-piece trial.",
+  "findings": [
+    {
+      "id": "F01",
+      "title": "The inner saw line cuts into the finished rim corners",
+      "location": "Build plan 39–57, 76–80 · all four stave profiles · STEP 1.2",
+      "evidence": "At z 580 mm the finished sector spans x ±26.464 and depth 134.451–152.400 along −Y. With the template radius on the stave bisector, the flat inner saw face is at 152.4 − 15.875 − 1.5875 = 134.9375 mm. The seam needs 136.525 cos 10° = 134.451 mm. That loses 0.487 mm before sanding. At z 274.32 the corner drop is only 1.014 mm. An inward shift could spend some outer waste, but the curved fence has no such offset datum. The width itself works at the rim. A rough tangent at 155.575 needs 54.86 mm across bevels versus 57.15 planed. Treating 2⅛ in as exact would leave only 0.65 mm radial cleanup at center.",
+      "impact": "The finished bore can break out at glue edges. Skimming to close the halves can also consume the turning allowance.",
+      "action": "Dimension both cradle registrations from the common axis, including the second flip, cutter and clamp clearance. Show the full inner and outer envelopes, corner relief budget and wall gauges before closing. Resolve the 9 mm CAD rim round versus 9.525 mm shop round.",
+      "test": "Overlay both bevels on a full-size blank through the entire curve. Require positive cleanup on every finished face after measured saw drift and skims, then gauge a nine-piece dry half and the closed bore against declared tolerances.",
+      "severity": "blocker",
+      "status": "open"
+    },
+    {
+      "id": "F02",
+      "title": "The mounted blank has no demonstrated clearance or retention",
+      "location": "Build plan 13–17, 30, 80–82 · turning and parting",
+      "evidence": "24 + 2 × ¼ = 24½ in leaves ½ in total on nominal 25 in centers before plate, plug shoulders and center engagement. Two exposed ¾ in layers would need 26 in even before hardware. Recesses could help. The untrimmed 36 in drawbar cannot finish flush as supplied. A centered faceted head sweeps 2 × 6.125 / cos 10° = 12.44 in, leaving 0.28 in radial on 13 in swing before runout, rest or projections. No plug sections, drive capacity, screw paths or remaining support at either near-parting cut are shown.",
+      "impact": "The assembly may not mount. Cutting the very ends that retain it risks release. The stated 300 to under 500 rpm has no verified basis.",
+      "action": "Provide a rated machine setup and dimensioned stack through release, including rod termination and center seat. Resolve torque transmission, interference with screws, balance and retained material with a qualified turner.",
+      "test": "Require measured usable span and positive swept clearance through every tool position on the selected machine, plus documented retention and speed limits for each stage before power. A static fit alone cannot clear rotation.",
+      "severity": "blocker",
+      "status": "open"
+    },
+    {
+      "id": "F03",
+      "title": "The tuning procedure lacks a limiting load and verified supports",
+      "location": "Build plan 61–72, 85–92 · STEP 1.2/1.24 and 1.20/1.22",
+      "evidence": "The wrap clears the sampled stave by 4.717 mm and the crown wrap clears the modeled skin by 4.899 mm. Hitches, movement and the real fold could take up these gaps. The static pose does not establish the loaded seats. Sixteen returns give 32 legs. Under uniform tension T the estimated total axial pull is about 30.8 T (for-analysis.md). The bottom weld is in a distributed hoop load path. The plan assigns it the whole pull without a force balance. No measured tension, drying increment, puller limit or joint capacities accompany the listening and movement stops.",
+      "impact": "Failure or slip could release stored energy before a visible warning. The limiting element is unknown.",
+      "action": "Define a measurable ceiling from tested rope, hitch, hide, all hoop welds, seat and glued shell capacities. Specify controlled unloading and inspection after drying and each tuning stage.",
+      "test": "First bound one unequal dry return and verify contact locations. Require qualified margins for the complete load path through drying, puller use and diamonds, including a stop below the first damage or slip threshold.",
+      "severity": "blocker",
+      "status": "needs-test"
+    },
+    {
+      "id": "F04",
+      "title": "The purchase list and head section omit the working fold",
+      "location": "Build plan 6–23, 87–91 · skin.part, flesh_ring.part, crown_wrap.part",
+      "evidence": "The Buy lists omit the separate bought shaved goat skin of about 18 in. The plan later calls for shaving. Nominal radius 228.6 mm less a mid-sheet route of 143.4 + π × 9.5 / 2 + 31.64 leaves about 38.6 mm for wrapping, return, grip and trimming before stretch. The model fills an annulus around the bar and shows no free return. Bare flesh ID 308.85 over 304.8 mm leaves 2.025 mm radial, only 1.025 after one 1 mm layer. Wrapped crown ID 317 leaves 6.1 mm radial before skin and hitches.",
+      "impact": "A wet, uneven hide may jam, pull through or leave too little to grip. A nominal disk diameter cannot establish capture.",
+      "action": "Specify usable defect-free diameter, shave state, wet thickness range, return path, grip reserve and level adjustment travel.",
+      "test": "On a stationary full-size rim mock-up check actual folded stock with wrapped, hitched crown at thickness extremes. Require continuous bearing, retained tail and documented travel without binding wet or dry before load trials.",
+      "severity": "major",
+      "status": "open"
+    },
+    {
+      "id": "F05",
+      "title": "The wrapped foot passage has little reserve against the stated target",
+      "location": "Build plan 71–72, 82–85 · change.json · STEP 1.2 and 1.24",
+      "evidence": "Bare lower ID 208.542 becomes 207.08 mm wrapped. Radius 98.425 at z 15.24 suggests 5.115 mm clearance. The 16 mm foot arc peaks near z 11.553 at 98.856 mm, leaving 4.684 mm, close to the approximate 3/16 in (4.763). Even that nominal gap falls to 2.779 mm at maximum foot_d by profile translation. No hard clash follows. The slide check precedes lacquer and wrapping.",
+      "impact": "Weld bead, ovality, extra cloth or growth may consume passage. Turning the foot down without a wall limit changes the shell.",
+      "action": "Keep the off-drum weld. Gauge worst finished foot and tightest wrapped bore before committing to final size. Set a minimum wall and passage criterion.",
+      "test": "Verify free passage up to the tying position over the largest finished profile with eccentricity and finish included. Record minimum clearance and remaining wall.",
+      "severity": "major",
+      "status": "needs-test"
+    },
+    {
+      "id": "F06",
+      "title": "The handle crowds a working lower hitch",
+      "location": "geometry-report.txt · Build plan 86–93 · bottom_loops[12] (1.53), handle 1.74.1–3",
+      "evidence": "Of 15 mesh flags, 12 adjacent lace pairs (0.2–0.4 mm, z ≈ 374) represent one continuous return segmented for display. Rotating the next start 22.5° puts it 0.915 mm from the preceding endpoint. The two matching lower loop and lace contacts at indices 0 and 8 (0.1 mm) are expected bearing. At index 0 source path points rotated by the 11.25° stagger sample 4.185 mm center spacing versus 4.3 mm modeled diameter. Neither group establishes a rigid clash. The remaining 1.5 mm at (−120.8, 0.9, 380.9) involves separate handle and hitch ropes. Both attach to the ring but need not pinch each other. The lacing model already reduces 4.7625 mm rope to 4.3 and the braid simplifies doubled strands.",
+      "impact": "The eye or whipping could chafe, shift a hitch or block retuning. Flexible displacement may also clear it.",
+      "action": "Show an indexed handle landing and the actual knot and whipping envelope. Keep carrying on hold pending load review.",
+      "test": "Mock up the wrap, hitch, two legs and handle at full diameter. Check free adjustment, hand room and unloaded swing, then under qualified carry loads require no trapping, hitch migration or abrasion.",
+      "severity": "major",
+      "status": "needs-test"
+    },
+    {
+      "id": "F07",
+      "title": "The bass display does not establish a tuning endpoint",
+      "location": "try_it.tab.txt · Build plan 90–92",
+      "evidence": "With wall 15.875 mm the source gives bowl volume 12.205 L and throat factor 0.02677 per mm. At 343000 mm/s the air estimate is 95.5 Hz. The programmed bass sweep 103 to 96 Hz is separate. The estimate omits head mass, tension and coupling. A hand strike drives both hide and cavity, and foot obstruction changes radiation.",
+      "impact": "Chasing the demo by tightening could exceed a safe limit.",
+      "action": "Label the acoustic estimate and define repeatable tap uniformity and usable pitch criteria within the load ceiling.",
+      "test": "After load clearance record humidity, hide thickness, ring heights and taps at all 16 positions. Compare repeated center and edge strikes with foot free and partially obstructed at fixed tension. Reject persistent unevenness or a missed agreed range before further tightening.",
+      "severity": "minor",
+      "status": "needs-test"
+    },
+    {
+      "id": "F08",
+      "title": "Block yield and half-shell closure lack a reproducible layout",
+      "location": "build_it.tab.txt Buy and steps · Build plan 8–13, 23, 39–49, 76–80",
+      "evidence": "The original gives one 26 in board each for zebrawood and sapele and one 52 in each for walnut and cherry. Six 25 × 6.5 in blocks yield 3/3/6/6 with no spare. A 24.5 in blank leaves 0.5 in length. At default wall the three translated profiles need about 6 − 2.625 + 2 × 1.25 + 0.1875 = 6.063 in across the face. This passes nominally. At z 381 the 17.89 mm radial wall plus 4.76 mm allowances leaves about 9.1 mm of the 31.75 pitch before kerf and slope corrections. The 20° sectors close ideally and 1.2/1.5 touch with zero common volume. A systematic 0.1° per wedge would leave 1.8° or about 4.8 mm at the rim. No half-shell restraint or band stations are dimensioned.",
+      "impact": "Band tension can distort an open half or slip on the flare. Flattening can hide angle error and shift the axis.",
+      "action": "Restore board lengths to the readable list. Show kerf and head-end marks, half supports, band paths and five clamp locations. Specify usable strap length around roughly 39 in of rough head perimeter plus take-up. Preserve the stripe sequence and nine-piece check.",
+      "test": "Verify three corrected profiles per block including end waste. Dry-clamp both nines in order, check coplanar ends and full seam contact without forced closure, then measure bore, roundness and axis before glue and after qualified cure.",
+      "severity": "major",
+      "status": "open"
+    },
+    {
+      "id": "F09",
+      "title": "Ring cut lengths assume perfect rolling and weld closure",
+      "location": "Build plan 14–15, 61–72 · ring profiles",
+      "evidence": "Flesh, crown and bottom centerline lengths 2πR are 990.23, 1020.39 and 680.09 mm. The two 1219.2 and one 914.4 mm rods cover these nominal lengths. Cutting to exact circumference first budgets nothing for roller flats, trim or weld shrinkage. Rope allocations 16 + 14 + 60 + 4 × 4.5 = 108 ft leave 17 ft of 125 before whipping and losses. Weave uses the main tail.",
+      "impact": "Out-of-round hoops can consume the small fit margins. Nominal rope allocation alone cannot guarantee knot yield.",
+      "action": "Specify shop rolling allowance and finished hoop gauges. Confirm rope consumption with actual knots and reserve the tail.",
+      "test": "Record finished IDs, flatness and weld inspection for all three hoops. Trial the repeated knot pitch and verify that the main run leaves both diamond rows and tie-off.",
+      "severity": "minor",
+      "status": "open"
+    }
+  ]
+}
